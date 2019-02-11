@@ -1,4 +1,4 @@
-# Lab 3 - Circuit Simulation
+# Lab 4- Op Amps
 # By: Lukas Banhidy and Jordan McKinney
 # Summary
 The goal of this lab was to use a potentiometer and OP-Amp chip to find actual voltage gain values that could be used in a comparison to theoretical values. A secondary goal was to observe the output of voltage follower as well as an integrator amplifier and a differentiator amplifier. 
