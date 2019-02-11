@@ -17,3 +17,6 @@ The results from the testing can be found in the images below:
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab4/blob/master/Lab4graph3.jpg)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab4/blob/master/Lab4table3.jpg)
 # Discussion
+1.) The performance of each amplifier circuit was on par with what was expected theoretically. The difference between the actual and theoretical gain values was in less than 1% of error. The comparison can be seen below:
+![](https://github.com/LSBA227/BAE305-Sp19-Lab4/blob/master/Gain%20Comparison.jpg)
+2.)
